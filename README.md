@@ -1,4 +1,4 @@
-## Damian Kozbur 
+<h2 align="center">Damian Kozbur</h2>
 
 Associate Professor · [Department of Economics, University of Zurich](https://www.econ.uzh.ch/en/people/faculty/kozbur.html)
 
